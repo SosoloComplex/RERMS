@@ -203,10 +203,17 @@ public class LoginView extends VerticalLayout {
             "  [theme='dark'] vaadin-email-field input," +
             "  [theme='dark'] vaadin-password-field input {" +
             "    color: #e0e0e0 !important;" +
-            "    background: #2a2a4e !important;" +
             "  }" +
-            "  [theme='dark'] .v-label {" +
-            "    color: #c0c0c0 !important;" +
+            "  [theme='dark'] vaadin-text-field label," +
+            "  [theme='dark'] vaadin-email-field label," +
+            "  [theme='dark'] vaadin-password-field label {" +
+            "    color: #e0e0e0 !important;" +
+            "    opacity: 1 !important;" +
+            "  }" +
+            "  [theme='dark'] vaadin-text-field [part='label']," +
+            "  [theme='dark'] vaadin-email-field [part='label']," +
+            "  [theme='dark'] vaadin-password-field [part='label'] {" +
+            "    color: #e0e0e0 !important;" +
             "  }" +
             "`;" +
             "document.head.appendChild(s);"
